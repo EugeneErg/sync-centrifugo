@@ -40,6 +40,10 @@ Version 6. The namespace `sync` lets everybody listen: the name of a topic canno
 
 On the other side is `@eugene-erg/sync/centrifugo` of [the client](https://github.com/EugeneErg/sync-js#signals).
 
+## What is promised
+
+Only a major version changes this: the class `Centrifugo` with the names of its parameters, the exception `NotSent`, and what goes to Centrifugo — an empty publication in the channel `prefix` + topic. New parameters may come at the end, all with defaults: give them by their names. The texts of the errors may change.
+
 ## Development
 
 ```bash
